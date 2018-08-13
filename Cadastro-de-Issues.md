@@ -19,13 +19,13 @@ Descrição do resultado que era esperado após a reprodução dos passos descri
 
 ***
 
-Além disso, as _issues_ também devem ser marcadas com labels que indicam a criticidade dos _bugs_ encontrados. A classificação de um _bug_ em relação à sua criticidade se dá seguinte maneira:
+Além disso, as _issues_ também devem ser marcadas com _labels_ que indicam a criticidade dos _bugs_ encontrados. A classificação de um _bug_ em relação à sua criticidade se dá seguinte maneira:
 
 |Criticidade|Descrição|
 |---|---|
-|Critical|Problemas que tornam a aplicação inutilizável; Vunerabilidades de segurança; Corrupção ou perda de dados|
-|Major|Problemas que impedem o uso normal da aplicação; Problemas que tornam uma funcionalidade específica inutilizável|
-|Normal|Problemas com impacto isolado no sistema; Problemas que o usuário consegue executar a tarefa de forma alternativa|
-|Minor|Problemas que não impedem o uso normal do sistema; Geralmente associados à problemas visuais que não impedem o uso da funcionalidade|
+|![](https://i.imgur.com/xJGa0Wu.png)|Problemas que tornam a aplicação inutilizável; Vunerabilidades de segurança; Corrupção ou perda de dados|
+|![](https://i.imgur.com/XOmwm5U.png)|Problemas que impedem o uso normal da aplicação; Problemas que tornam uma funcionalidade específica inutilizável|
+|![](https://i.imgur.com/BH1ji4N.png)|Problemas com impacto isolado no sistema; Problemas que o usuário consegue executar a tarefa de forma alternativa|
+|![](https://i.imgur.com/mQB6fXq.png)|Problemas que não impedem o uso normal do sistema; Geralmente associados à problemas visuais que não impedem o uso da funcionalidade|
 
-A prioridade de resolução do _bug_ se dá de acordo com sua criticidadade. 
+A prioridade de resolução do _bug_ se dá de acordo com sua criticidade. 
