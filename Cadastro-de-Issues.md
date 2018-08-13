@@ -23,5 +23,8 @@ Além disso, as _issues_ também devem ser marcadas com labels que indicam a cri
 
 |Criticidade|Descrição|
 |---|---|
-|Critical|x|
+|Critical|Problemas que tornam a aplicação inutilizável; Vunerabilidades de segurança; Corrupção ou perda de dados|
+|Major|Problemas que impedem o uso normal da aplicação; Problemas que tornam uma funcionalidade específica inutilizável|
+|Normal|Problemas com impacto isolado no sistema; Problemas que o usuário consegue executar a tarefa de forma alternativa|
+|Minor|Problemas que não impedem o uso normal do sistema; Geralmente associados à problemas visuais que não impedem o uso da funcionalidade|
  
