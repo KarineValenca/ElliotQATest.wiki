@@ -1,5 +1,7 @@
 O cadastro de _issues_ tem como objetivo deixar claro à equipe de desenvolvimento problemas e _bugs_ encontrados durante os testes e em produção. Dessa forma, o cadastro de _issues_ deve seguir o modelo seguinte:
 
+***
+
 ## [Funcionalidade] Breve descrição da issue
 ### Problema: 
 
@@ -13,3 +15,13 @@ Descrição do que foi obtido ao reproduzir o bug. Aqui deve ser incluídos (se 
 ### Resultado esperado: 
 
 Descrição do resultado que era esperado após a reprodução dos passos descritos anteriormente. Aqui pode ser incluído telas de protótipo para ajudar na visualização do esperado.
+
+
+***
+
+Além disso, as _issues_ também devem ser marcadas com labels que indicam a criticidade dos _bugs_ encontrados. A classificação de um _bug_ em relação à sua criticidade se dá seguinte maneira:
+
+|Criticidade|Descrição|
+|---|---|
+|Critical|x|
+ 
