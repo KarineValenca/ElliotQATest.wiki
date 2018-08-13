@@ -18,6 +18,7 @@ Descrição do resultado que era esperado após a reprodução dos passos descri
 
 
 ***
+Um exemplo de issue pode ser encontrada nesse link: [[Login] Não é possível realizar login no aplicativo android](https://github.com/KarineValenca/ElliotQATest/issues/1)
 
 Além disso, as _issues_ também devem ser marcadas com _labels_ que indicam a criticidade dos _bugs_ encontrados. A classificação de um _bug_ em relação à sua criticidade se dá seguinte maneira:
 
