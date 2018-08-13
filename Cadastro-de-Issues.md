@@ -1,1 +1,15 @@
-# Cadastro de Issues:
+O cadastro de _issues_ tem como objetivo deixar claro à equipe de desenvolvimento problemas e _bugs_ encontrados durante os testes e em produção. Dessa forma, o cadastro de _issues_ deve seguir o modelo seguinte:
+
+## [Funcionalidade] Breve descrição da issue
+### Problema: 
+
+Descrição e contexto do problema encontrado. 
+### Passos para reprodução: 
+
+Descrição dos passos para reproduzir o problema encontrado. Aqui deve ser descrito as telas acessadas, botões utilizados e valores de campo. 
+### Resultado obtido: 
+
+Descrição do que foi obtido ao reproduzir o bug. Aqui deve ser incluídos (se possível) prints da tela com o resultado obtido.
+### Resultado esperado: 
+
+Descrição do resultado que era esperado após a reprodução dos passos descritos anteriormente. Aqui pode ser incluído telas de protótipo para ajudar na visualização do esperado.
