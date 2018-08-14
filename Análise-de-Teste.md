@@ -1,0 +1,1 @@
+## Cadastro de issues e melhorias via github/gitlab
