@@ -15,7 +15,7 @@ Descrição do que foi obtido ao reproduzir o bug. Aqui deve ser incluídos (se 
 ### Resultado esperado: 
 Descrição do resultado que era esperado após a reprodução dos passos descritos anteriormente. Aqui pode ser incluído telas de protótipo para ajudar na visualização do esperado.
 
-### Obserações:
+### Observações:
 Campo opcional. Aqui deve ser incluído qualquer tipo de observação referente ao problema encontrado. Por exemplo: versão do android na qual o erro reportado foi encontrado.
 ***
 Um exemplo de issue pode ser encontrada nesse link: [[Login] Não é possível realizar login no aplicativo android](https://github.com/KarineValenca/ElliotQATest/issues/1)
