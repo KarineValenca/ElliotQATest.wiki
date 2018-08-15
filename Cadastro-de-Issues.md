@@ -4,19 +4,19 @@ O cadastro de _issues_ tem como objetivo deixar claro à equipe de desenvolvimen
 
 ## [Funcionalidade] Breve descrição da issue
 ### Problema: 
-
 Descrição e contexto do problema encontrado. 
+
 ### Passos para reprodução: 
-
 Descrição dos passos para reproduzir o problema encontrado. Aqui deve ser descrito as telas acessadas, botões utilizados e valores de campo. 
+
 ### Resultado obtido: 
-
 Descrição do que foi obtido ao reproduzir o bug. Aqui deve ser incluídos (se possível) prints da tela com o resultado obtido.
-### Resultado esperado: 
 
+### Resultado esperado: 
 Descrição do resultado que era esperado após a reprodução dos passos descritos anteriormente. Aqui pode ser incluído telas de protótipo para ajudar na visualização do esperado.
 
-
+### Obserações:
+Campo opcional. Aqui deve ser incluído qualquer tipo de observação referente ao problema encontrado. Por exemplo: versão do android na qual o erro reportado foi encontrado.
 ***
 Um exemplo de issue pode ser encontrada nesse link: [[Login] Não é possível realizar login no aplicativo android](https://github.com/KarineValenca/ElliotQATest/issues/1)
 
