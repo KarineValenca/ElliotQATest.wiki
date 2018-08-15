@@ -1,4 +1,4 @@
-O cadastro de _issues_ tem como objetivo deixar claro à equipe de desenvolvimento problemas e _bugs_ encontrados durante os testes e em produção. Dessa forma, o cadastro de _issues_ deve seguir o modelo seguinte:
+O cadastro de _issues_ tem como objetivo deixar claro à equipe de desenvolvimento problemas e _bugs_ encontrados durante os testes e em produção. Essas issues poderão ser cadastradas em repositórios do GitHub/GitLab de modo a ficarem mais visíveis para o desenvolvedor. Dessa forma, o cadastro de _issues_ deve seguir o modelo seguinte:
 
 ***
 
