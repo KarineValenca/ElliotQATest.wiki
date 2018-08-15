@@ -1,4 +1,6 @@
-As sugestões de melhorias tem como objetivo informar sugestões de melhorias nas funcionalidades à equipe de desenvolvimento. Dessa forma, o cadastro de melhorias deve seguir o modelo seguinte:
+As sugestões de melhorias tem como objetivo informar sugestões de melhorias nas funcionalidades à equipe de desenvolvimento. Essas sugestões poderão ser cadastradas em repositórios do GitHub/GitLab de modo a ficarem mais visíveis para o desenvolvedor.
+
+Dessa forma, o cadastro de melhorias deve seguir o modelo seguinte:
 
 ***
 ## [Funcionalidade] Breve descrição da melhoria
