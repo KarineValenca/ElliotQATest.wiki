@@ -11,7 +11,7 @@ Baseado no [Semantic Versioning](https://semver.org/) podemos considerar 3 tipos
 |Patch|Correções de bugs|Smoke testing e Sanity Testing|
 
 Descrição de cada tipo de teste:
-* Regression testing: Teste completo do sistema
+* Regression testing: Teste usado para garantir o funcionamento correto de todo o sistema.
 * Smoke testing: Teste que garante que as principais funcionalidades do sistema estão funcionando adequadamente. Os casos de teste incluídos como smoke test, no aplicativo da Elliot, são: Login/logout, Compra e venda de bitcoins, depósito de dinheiro na conta Elliot, depósito de bitcoins via QRCode.
 * Sanity testing: Teste utilizado para garantir que uma funcionalidade específica tem o funcionamento esperado. Sempre que uma funcionalidade nova ou uma correção de bug for feita, a execução desse tipo de teste vai permitir a verificação do funcionamento correto da funcionalidade. A execução desse teste pode cobrir mais de uma funcionalidade por vez. 
 
