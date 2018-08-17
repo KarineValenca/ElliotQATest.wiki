@@ -21,9 +21,12 @@ Desta forma, sempre que uma grande mudança for realizada no sistema, como por e
 _Todos os problemas e melhorias encontrados durante os testes devem ser registrados. Porém, a resolução de problemas mais simples, que não afetam o uso da funcionalidade (como bugs:minor e melhorias) devem ser discutidas com a equipe de desenvolvimento e a equipe negocial, de forma avaliar se o item deve ser resolvido imediatamente ou ser incluído em entregas futuras._ **Melhorar o texto**
 
 ## Ambiente de testes
-**Incluir texto falando da necessidade de um ambiente de QA onde versões instáveis do código serão geradas** 
+Para a melhor execução dos testes, é interessante a criação de um ambiente de testes. Nesse ambiente, será feito o _deploy_ das funcionalidades a serem testadas. Esse ambiente, deve ter características semelhantes ao ambiente de produção, de forma a prevenir que erros não identificados no ambiente de testes apareçam no ambiente de produção.
 
-Para a melhor execução dos testes, é interessante a criação de um ambiente de testes. 
+Esse ambiente também deve ser separado do ambiente de desenvolvimento, uma vez que a massa de dados utilizados pelos desenvolvedores durante a implementação, pode interferir na execução dos testes. Além disso, no ambiente de desenvolvimento, funcionalidades "quebradas" são constantemente incluídas, o que pode atrapalhar no processo de teste.  Outro fator importante para o ambiente de teste, é que os dados inseridos nele possam ser excluídos a qualquer momento 
+e que seja um ambiente passível de erros, ou seja, esse ambiente não deve ser utilizado para demonstrações do sistema. 
 
-Abordagens de branchs:
+### Organização de _branchs_:
  ** aqui fazer um desenho do processo de teste, testar na própria branch e então mergear no branch qa, no final da release testar toda o branch de qa e entao liberar a release.
+
+Para auxiliar no processo de teste e agilizar a entrega das releases, é interessante que haja uma organização apropriada de _branchs_. 
