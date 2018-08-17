@@ -1,4 +1,4 @@
-_**TEXTO INFORMANDO QUE NÃO É ADEQUADO TESTAR TUDO SEMPRE**_
+## Conjunto de testes por incremento
 
 De acordo com o incremento de software entregue, deve ser realizado o procedimento de teste adequado. Como não é viável testar tudo sempre que um incremento for entregue, deve haver uma boa estratégia de teste para garantir a qualidade do produto entregue, dentro do tempo e do prazo adequado.
 
@@ -15,7 +15,8 @@ Descrição de cada tipo de teste:
 * Smoke testing: Teste que garante que as principais funcionalidades do sistema estão funcionando adequadamente. Os casos de teste incluídos como smoke test, no aplicativo da Elliot, são: Login/logout, Compra e venda de bitcoins, depósito de dinheiro na conta Elliot, depósito de bitcoins via QRCode.
 * Sanity testing: Teste utilizado para garantir que uma funcionalidade específica tem o funcionamento esperado. Sempre que uma funcionalidade nova ou uma correção de bug for feita, a execução desse tipo de teste vai permitir a verificação do funcionamento correto da funcionalidade. A execução desse teste pode cobrir mais de uma funcionalidade por vez. 
 
-**Além disso, sempre que uma release for entregue, deve ser realizado o teste de regressão.**
+Desta forma, sempre que uma grande mudança for realizada no sistema, como por exemplo, uma mudança de arquitetura, deve ser feito o teste de regressão. Além disso, o teste de regressão também deve ser feito sempre antes de uma release ser entregue, para garantir que a junção das funcionalidade implementadas na release não estão afetando uma às outras. O smoke testing e o sanity testing serão feitos na correção de bugs e na implementação de novas funcionalidades, permitindo assim assegurar o funcionamento correto da funcionalidade alterada e o funcionamentos das principais funcionalidades do sistema.
+
 
 **Incluir texto falando da necessidade de um ambiente de QA onde versões instáveis do código serão geradas** 
 
