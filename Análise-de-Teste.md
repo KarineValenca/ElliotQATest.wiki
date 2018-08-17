@@ -30,3 +30,7 @@ e que seja um ambiente passível de erros, ou seja, esse ambiente não deve ser 
  ** aqui fazer um desenho do processo de teste, testar na própria branch e então mergear no branch qa, no final da release testar toda o branch de qa e entao liberar a release.
 
 Para auxiliar no processo de teste e agilizar a entrega das releases, é interessante que haja uma organização apropriada de _branchs_. 
+
+_ colocar imagem do fluxo de branchs aqui_
+
+Master contém a versão estável do sistema que está em produção
