@@ -6,13 +6,14 @@ Baseado no [Semantic Versioning](https://semver.org/) podemos considerar 3 tipos
 
 |Tipo de incremento|Descrição|Conjunto de testes|
 |---|---|---|
-|Major|Alterações de API incopatíveis|Regression testing|
+|Major|Alterações de API incompatíveis|Regression testing|
 |Minor|Adição de funcionalidade|Smoke testing e Sanity Testing|
 |Patch|Correções de bugs|Smoke testing e Sanity Testing|
 
-* Regression testing:
-* Smoke testing:
-* Sanity testing:
+Descrição de cada tipo de teste:
+* Regression testing: Teste completo do sistema
+* Smoke testing: Teste que garante que as principais funcionalidades do sistema estão funcionando adequadamente. Os casos de teste incluídos como smoke test, no aplicativo da Elliot, são: Login/logout, Compra e venda de bitcoins, depósito de dinheiro na conta Elliot, depósito de bitcoins via QRCode.
+* Sanity testing: Teste utilizado para garantir que uma funcionalidade específica tem o funcionamento esperado. Sempre que uma funcionalidade nova ou uma correção de bug for feita, a execução desse tipo de teste vai permitir a verificação do funcionamento correto da funcionalidade. A execução desse teste pode cobrir mais de uma funcionalidade por vez. 
 
 **Além disso, sempre que uma release for entregue, deve ser realizado o teste de regressão.**
 
