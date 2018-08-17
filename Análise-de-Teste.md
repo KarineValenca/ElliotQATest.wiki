@@ -17,7 +17,13 @@ Descrição de cada tipo de teste:
 
 Desta forma, sempre que uma grande mudança for realizada no sistema, como por exemplo, uma mudança de arquitetura, deve ser feito o teste de regressão. Além disso, o teste de regressão também deve ser feito sempre antes de uma release ser entregue, para garantir que a junção das funcionalidade implementadas na release não estão afetando uma às outras. O smoke testing e o sanity testing serão feitos na correção de bugs e na implementação de novas funcionalidades, permitindo assim assegurar o funcionamento correto da funcionalidade alterada e o funcionamentos das principais funcionalidades do sistema.
 
+## Reporte e correção dos problemas
+_Todos os problemas e melhorias encontrados durante os testes devem ser registrados. Porém, a resolução de problemas mais simples, que não afetam o uso da funcionalidade (como bugs:minor e melhorias) devem ser discutidas com a equipe de desenvolvimento e a equipe negocial, de forma avaliar se o item deve ser resolvido imediatamente ou ser incluído em entregas futuras._ **Melhorar o texto**
 
+## Ambiente de testes
 **Incluir texto falando da necessidade de um ambiente de QA onde versões instáveis do código serão geradas** 
 
-_Todos os problemas e melhorias encontrados durante os testes devem ser registrados. Porém, a resolução de problemas mais simples, que não afetam o uso da funcionalidade (como bugs:minor e melhorias) devem ser discutidas com a equipe de desenvolvimento e a equipe negocial, de forma avaliar se o item deve ser resolvido imediatamente ou ser incluído em entregas futuras._ **Melhorar o texto**
+Para a melhor execução dos testes, é interessante a criação de um ambiente de testes. 
+
+Abordagens de branchs:
+ ** aqui fazer um desenho do processo de teste, testar na própria branch e então mergear no branch qa, no final da release testar toda o branch de qa e entao liberar a release.
