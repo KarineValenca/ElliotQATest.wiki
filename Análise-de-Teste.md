@@ -26,11 +26,15 @@ Para a melhor execução dos testes, é interessante a criação de um ambiente 
 Esse ambiente também deve ser separado do ambiente de desenvolvimento, uma vez que a massa de dados utilizados pelos desenvolvedores durante a implementação, pode interferir na execução dos testes. Além disso, no ambiente de desenvolvimento, funcionalidades "quebradas" são constantemente incluídas, o que pode atrapalhar no processo de teste.  Outro fator importante para o ambiente de teste, é que os dados inseridos nele possam ser excluídos a qualquer momento 
 e que seja um ambiente passível de erros, ou seja, esse ambiente não deve ser utilizado para demonstrações do sistema. 
 
-### Organização de _branchs_:
+## Organização de _branchs_:
  ** aqui fazer um desenho do processo de teste, testar na própria branch e então mergear no branch qa, no final da release testar toda o branch de qa e entao liberar a release.
 
-Para auxiliar no processo de teste e agilizar a entrega das releases, é interessante que haja uma organização apropriada de _branchs_. 
+Para auxiliar no processo de teste e agilizar a entrega das releases, é interessante que haja uma organização apropriada de _branchs_. Na imagem abaixo, é proposto uma organização de branchs que leva em consideração o processo de QA.
 
-_ colocar imagem do fluxo de branchs aqui_
+![Organização de Branchs](https://i.imgur.com/6mo2uMe.png)
 
-Master contém a versão estável do sistema que está em produção
+**Master:** contém a versão estável do sistema que está em produção. 
+**Develop:** branch com versão estável do código. A partir dessa branch é que as branchs de QA, de correção de bugs ou de funcionalidade são geradas. 
+**QA:** branch onde as funcionalidades e correções de bugs são testadas. Quando uma funcionalidade que está na branch Bugfix/Feature é finalizada, essa branch deve ser mergeada na QA para passar pelo teste. Quando a funcionalidade for aprovada, a branch QA pode ser mergeada na branch develop, uma vez que teremos uma versão estável do código.
+**Bugfix/Feature:** branch de desenvolvimento de novas funcionalidades ou correções de bugs.
+**hotfix:** branch para correção de bugs emergenciais que estão afetando diretamente os usuários em produção. É gerada a partir da master. O hotfix pode ser testado na própria branch e assim que for aprovado, será mergeado diretamente na master.
