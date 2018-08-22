@@ -34,7 +34,11 @@ Para auxiliar no processo de teste e agilizar a entrega das releases, é interes
 ![Organização de Branchs](https://i.imgur.com/6mo2uMe.png)
 
 **Master:** contém a versão estável do sistema que está em produção. 
+
 **Develop:** branch com versão estável do código. A partir dessa branch é que as branchs de QA, de correção de bugs ou de funcionalidade são geradas. 
+
 **QA:** branch onde as funcionalidades e correções de bugs são testadas. Quando uma funcionalidade que está na branch Bugfix/Feature é finalizada, essa branch deve ser mergeada na QA para passar pelo teste. Quando a funcionalidade for aprovada, a branch QA pode ser mergeada na branch develop, uma vez que teremos uma versão estável do código.
+
 **Bugfix/Feature:** branch de desenvolvimento de novas funcionalidades ou correções de bugs.
+
 **hotfix:** branch para correção de bugs emergenciais que estão afetando diretamente os usuários em produção. É gerada a partir da master. O hotfix pode ser testado na própria branch e assim que for aprovado, será mergeado diretamente na master.
