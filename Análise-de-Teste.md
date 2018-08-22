@@ -27,8 +27,6 @@ Esse ambiente também deve ser separado do ambiente de desenvolvimento, uma vez 
 e que seja um ambiente passível de erros, ou seja, esse ambiente não deve ser utilizado para demonstrações do sistema. 
 
 ## Organização de _branchs_:
- ** aqui fazer um desenho do processo de teste, testar na própria branch e então mergear no branch qa, no final da release testar toda o branch de qa e entao liberar a release.
-
 Para auxiliar no processo de teste e agilizar a entrega das releases, é interessante que haja uma organização apropriada de _branchs_. Na imagem abaixo, é proposto uma organização de branchs que leva em consideração o processo de QA.
 
 ![Organização de Branchs](https://i.imgur.com/6mo2uMe.png)
