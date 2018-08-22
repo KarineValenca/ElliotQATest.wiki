@@ -61,3 +61,20 @@ O processo de teste, então, ocorrerá da seguinte maneira:
 - Caso haja problemas, o time de QA deve notificar a equipe por meio de issues, aguardar a correção dos problemas e então prosseguir com os testes.
 
 - Caso não seja encontrado nenhum problema, a branch develop é mergeada na master, e a nova release pode ser lançada. 
+
+## Extra: Boards do ZenHub
+O ZenHub pode ajudar a melhorar a visualização do andamento das issues. Os desenvolvedores podem ir movendo as issues para a pipeline adequada de acordo com o andamento da issues. A imagem abaixo tem uma sugestão de board, levando em consideração o processo de QA:
+
+![zenhub](https://i.imgur.com/DSZmfkG.png)
+
+- Backlog: Issues dentro do planejamento da release.
+
+- In progress: Issues que estão sendo desenvolvidas.
+
+- Code Review: Issues que foram finalizadas, mas estão esperando pelo processo de code review.
+
+- QA: Issues que já passaram pelo code review, mas estão esperando pelo processo de QA.
+
+- Done: Issues que passaram pelo QA e que já foram mergeadas na branch develop.
+
+Quando a issue/pull-request for reprovado pelo processo de code review ou pelo processo de qa, ela deve ser movida de volta para a pipeline "In progress" e o desenvolvedor responsável deve ser notificado.
