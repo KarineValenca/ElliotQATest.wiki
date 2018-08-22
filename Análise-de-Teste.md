@@ -42,3 +42,24 @@ Para auxiliar no processo de teste e agilizar a entrega das releases, é interes
 **Bugfix/Feature:** branch de desenvolvimento de novas funcionalidades ou correções de bugs.
 
 **hotfix:** branch para correção de bugs emergenciais que estão afetando diretamente os usuários em produção. É gerada a partir da master. O hotfix pode ser testado na própria branch e assim que for aprovado, será mergeado diretamente na master.
+
+## Processo de teste
+O processo de teste, então, ocorrerá da seguinte maneira:
+
+- Desenvolvedor cria branch_01 para a nova funcionalidade a partir da branch develop
+
+- Ao finalizar a funcionalidade, desenvolvedor criar um pull-request e notifica time de QA.
+
+- Time de QA faz o merge da branch_01 na branch QA. 
+
+- Time de QA realiza os testes na funcionalidade de acordo com o conjunto de testes definido por incremento.
+
+- Caso funcionalidade não passe, time de QA deve notificar desenvolvedor, listando os problemas pelo pull-request. Time de QA deve aguardar as correções e então prosseguir com os testes.
+
+- Caso a funcionalidade seja aprovada, time de QA deve mergear a branch QA na branch develop.
+
+- Ao final de uma release, a branch develop passa pelo teste de regressão.
+
+- Caso haja problemas, o time de QA deve notificar a equipe por meio de issues, aguardar a correção dos problemas e então prosseguir com os testes.
+
+- Caso não seja encontrado nenhum problema, a branch develop é mergeada na master, e a nova release pode ser lançada. 
