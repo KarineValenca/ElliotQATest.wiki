@@ -2,7 +2,7 @@
 
 De acordo com o incremento de software entregue, deve ser realizado o procedimento de teste adequado. Como não é viável testar tudo sempre que um incremento for entregue, deve haver uma boa estratégia de teste para garantir a qualidade do produto entregue, dentro do tempo estimado.
 
-Baseado no [Semantic Versioning](https://semver.org/) podemos considerar 3 tipos de incremento de software (major, minor e patch). Para cada tipo de incremento, um conjunto de testes deve ser realizado. A seguir é apresentado os tipos de incremento, com sua descrição e qual é o conjunto de testes esperado para cada incremento.
+Baseado no [Semantic Versioning](https://semver.org/) podemos considerar 3 tipos de incremento de software (major, minor e patch). Para cada tipo de incremento, um conjunto de testes deve ser realizado. A seguir é apresentado os tipos de incremento, com sua descrição e qual é o conjunto de testes que deve ser executado para cada incremento.
 
 |Tipo de incremento|Descrição|Conjunto de testes|
 |---|---|---|
