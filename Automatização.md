@@ -1,1 +1,0 @@
-Foram usados tags para sinalizar que tipo de teste é e auxiliar quando casos de testes específicos serão rodados.
