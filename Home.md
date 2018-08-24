@@ -4,7 +4,7 @@ Aqui se encontra a documentação referente ao teste do processo seletivo de QA 
 
 * [Casos de testes](https://github.com/KarineValenca/ElliotQATest/wiki/Casos-de-teste)
 
-* [Automatização](https://github.com/KarineValenca/ElliotQATest/wiki/Automatiza%C3%A7%C3%A3o)
+* [Automatização](https://github.com/KarineValenca/ElliotQATest/wiki/Automatiza%C3%A7%C3%A3o-de-testes)
 
 * [Cadastro de Issues](https://github.com/KarineValenca/ElliotQATest/wiki/Cadastro-de-Issues)
 
