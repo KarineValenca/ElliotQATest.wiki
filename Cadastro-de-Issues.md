@@ -12,7 +12,7 @@ Descrição e contexto do problema encontrado.
 Descrição dos passos para reproduzir o problema encontrado. Aqui deve ser descrito as telas acessadas, botões utilizados e valores de campo. 
 
 ### Resultado obtido: 
-Descrição do que foi obtido ao reproduzir o bug. Aqui deve ser incluídos (se possível) prints da tela com o resultado obtido.
+Descrição do problema obtido ao reproduzir o bug. Aqui deve ser incluídos (se possível) prints da tela com o resultado obtido.
 
 ### Resultado esperado: 
 Descrição do resultado que era esperado após a reprodução dos passos descritos anteriormente. Aqui pode ser incluído telas de protótipo para ajudar na visualização do esperado.
