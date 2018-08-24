@@ -22,6 +22,8 @@ Os links a seguir apresentam os casos de teste para cada uma das funcionalidades
 * [Depositar Bitcoins via QR Code](https://github.com/KarineValenca/ElliotQATest/blob/master/features/bitcoin_deposit.feature)
 
 **Outras considerações:**
+* Os casos de teste foram escritos em inglês.
+
 * O caso de teste "Depositar dinheiro na Elliot" engloba apenas a geração de um boleto com o valor selecionado, uma vez que o processo de pagamento do boleto deve ser externo à Elliot.
 
 * O caso de teste "Depositar bitcoin via QR Code" engloba apenas a geração do QR Code com o valor selecionado, uma vez que o processo de depósito de bitcoin pela leitura do QR Code deve ser externo à Elliot.
