@@ -13,9 +13,9 @@ Aqui se encontra a documentação referente ao teste do processo seletivo de QA 
 
 Algumas coisas foram assumidas para o desenvolvimento do teste:
 
-* Pressupus que utilizam github ou gitlab para a manutenção das versões do código. Dessa forma, considerei adequado que o registro de issues e melhorias fossem registradas nessas ferramentas também. Caso a empresa não adote nenhuma dessas duas ferramentas, ajustes podem ser feitos para melhor adequar à equipe de desenvolvimento. 
+* Assumi que utilizam github ou gitlab para a manutenção das versões do código. Dessa forma, considerei adequado que o registro de issues e melhorias fossem registradas nessas ferramentas também. Caso a empresa não adote nenhuma dessas duas ferramentas, ajustes podem ser feitos para melhor adequar à equipe de desenvolvimento. 
 
-* Pressupus que utilizam pull-requests para a entrega de funcionalidades.
+* Assumi que utilizam pull-requests para a entrega de funcionalidades.
 
 * Nos casos de teste, abstrai o comportamento das funcionalidades. Na maioria das vezes, assumi o funcionamento mais simples da funcionalidade para simplificar a escrita dos casos de testes.
 
